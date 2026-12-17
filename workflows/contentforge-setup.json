@@ -1,0 +1,12 @@
+{
+  "name": "ContentForge — Setup (run once)",
+  "nodes": [
+    {"id":"cf-setup-1","name":"Run setup","type":"n8n-nodes-base.manualTrigger","typeVersion":1,"position":[0,0],"parameters":{}},
+    {"id":"cf-setup-2","name":"Create content queue spreadsheet","type":"n8n-nodes-base.googleSheets","typeVersion":4.7,"position":[224,0],"parameters":{"resource":"spreadsheet","operation":"create","title":"ContentForge — Content Queue","sheetsUi":{"sheetValues":[{"title":"Queue"}]}}}
+  ],
+  "connections": {
+    "Run setup": {"main": [[{"node": "Create content queue spreadsheet", "type": "main", "index": 0}]]}
+  },
+  "settings": {"executionOrder": "v1"},
+  "pinData": {}
+}
